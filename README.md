@@ -10,10 +10,6 @@ Enlaces del proyecto
     Sitio en GitHub Pages: https://<tu-usuario>.github.io/valhalla-landing-<nombre>-<apellido>/
 
 
-Validación W3C
-
-    Reemplaza esta línea con tu captura del validador W3C sin errores: ![Validación W3C](assets/img/w3c-validador.png)
-
 ## Decisiones técnicas
 
     Etiquetas HTML semánticas en lugar de puro <div>: Usé <header>, <nav>, <main>, <section>, <article>, <figure>, <figcaption>, <blockquote>, <details> y <footer> para darle significado a cada parte del contenido y mejorar la accesibilidad y la lectura del código.
