@@ -7,7 +7,7 @@
 Enlaces del proyecto
 
     Repositorio en GitHub: https://github.com/Nani-Acev/Valhalla-landing-Danna-Acevedo.git
-    Sitio en GitHub Pages: https://<tu-usuario>.github.io/valhalla-landing-<nombre>-<apellido>/
+    Sitio en GitHub Pages: https://Nani-Acev.github.io/valhalla-landing-Danna-Acevedo/
 
 
 ## Decisiones técnicas
